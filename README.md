@@ -86,15 +86,6 @@
 ![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
 
-> 🎯 技术栈依据实际项目代码整理（`fly-one-server` / `uav-control-server`）
-
-**🚁 领域能力**
-
-- 基于 **MQTT** 的 **大疆机场 / 无人机 Cloud API** 对接：设备注册、航线任务下发、媒体文件上传、HMS 告警等
-- **GB28181** 国标视频接入与视频流对接
-- **多租户 / 多环境**部署架构（按地区独立配置与交付）
-- 外部系统对接：天气 API、GraphQL、阿里云 RTC 等
-
 ---
 
 ### 📊 GitHub 统计
