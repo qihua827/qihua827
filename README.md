@@ -2,7 +2,7 @@
 <h3 align="center">Java 后端开发工程师 · 无人机 / 低空经济领域</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Java+Backend+Developer;UAV+%2F+Low-Altitude+Economy;Spring+Boot+%C2%B7+Vue3+%C2%B7+Cesium+%C2%B7+MQTT" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=640&lines=Java+Backend+Developer;UAV+%2F+Low-Altitude+Economy;Spring+Boot+%C2%B7+MQTT+%C2%B7+Redis+%C2%B7+PostgreSQL" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,9 +14,10 @@
 
 ### 👋 关于我
 
-- 🔭 目前从事 **无人机 / 低空经济** 方向的后端开发
-- 🛰️ 参与开发 **无人机综合管控平台**、低空 **“一网统飞”服务端**，已在多个省市的政务 / 公安场景落地部署
-- 🎥 熟悉 **DJI 机场云 API**、**GB28181** 国标视频接入、**GAT1400** 视图库、**大疆航线 KMZ** 等无人机生态对接
+- 🔭 无人机 / 低空经济行业 **Java 后端开发工程师**
+- 🛰️ 参与开发 **政务低空“一网统飞”服务端**、**无人机综合管控平台**，已在多个省市的政务 / 公安场景落地部署
+- 🎥 熟悉无人机生态后端对接：**DJI 机场云 API**、**GB28181 国标视频接入**、**GAT1400 视图库**、**大疆航线 KMZ**
+- ⚙️ 关注高并发设备接入、实时消息架构（MQTT / WebSocket）、分布式任务调度
 - 🌱 持续学习：Spring Boot 4 / Spring AI、低空经济基础设施、流媒体服务
 - 📫 联系我：`a2220397463@163.com`
 
@@ -24,68 +25,87 @@
 
 ### 🚀 技术栈
 
-**🖥️ 后端**
+**⚡ 核心技能**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Cloud Alibaba](https://img.shields.io/badge/Spring%20Cloud%20Alibaba-FF6A00?style=flat-square)
-![MyBatis-Plus](https://img.shields.io/badge/MyBatis--Plus-C8102E?style=flat-square)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![Sa-Token](https://img.shields.io/badge/Sa--Token-00BFFF?style=flat-square)
-![MapStruct](https://img.shields.io/badge/MapStruct-8A2BE2?style=flat-square)
-![Redisson](https://img.shields.io/badge/Redisson-C41E24?style=flat-square&logo=redis&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,idea,git,github,docker,linux,redis,mysql,postgres,mongodb,elasticsearch,prometheus,grafana,nginx" alt="Core Skills" />
+</p>
 
-**🖼️ 前端**
+**☕ 语言 & 框架**
 
-![Vue 3](https://img.shields.io/badge/Vue3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Element Plus](https://img.shields.io/badge/Element%20Plus-409EFF?style=flat-square&logo=element&logoColor=white)
-![Pinia](https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=pinia&logoColor=white)
-![ECharts](https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white)
-![Cesium](https://img.shields.io/badge/Cesium-2D9CDB?style=flat-square&logo=cesium&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-![高德地图](https://img.shields.io/badge/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE-FF6A00?style=flat-square)
-![Pixi.js](https://img.shields.io/badge/Pixi.js-E2215A?style=flat-square)
-![MQTT.js](https://img.shields.io/badge/MQTT.js-660066?style=flat-square&logo=mqtt&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Cloud Alibaba](https://img.shields.io/badge/Spring_Cloud_Alibaba-FF6A00?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Sa-Token](https://img.shields.io/badge/Sa--Token-00BFFF?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge)
 
-**🗄️ 数据库 & 中间件**
+**🗄️ 数据 & 存储**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![RocketMQ](https://img.shields.io/badge/RocketMQ-D77310?style=flat-square&logo=apacherocketmq&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
-![Nacos](https://img.shields.io/badge/Nacos-339AF0?style=flat-square&logo=nacos&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![MyBatis-Plus](https://img.shields.io/badge/MyBatis--Plus-C8102E?style=for-the-badge)
+![MapStruct](https://img.shields.io/badge/MapStruct-8A2BE2?style=for-the-badge)
+![Druid](https://img.shields.io/badge/Druid-29BEB0?style=for-the-badge)
+![Redisson](https://img.shields.io/badge/Redisson-C41E24?style=for-the-badge)
 
-**🗺️ GIS / 无人机协议**
+**📡 消息 & 通信**
 
-![GeoTools](https://img.shields.io/badge/GeoTools-1E7A46?style=flat-square)
-![GeoServer](https://img.shields.io/badge/GeoServer-5C7CFA?style=flat-square)
-![GB28181](https://img.shields.io/badge/GB28181-0052CC?style=flat-square)
-![GAT1400](https://img.shields.io/badge/GAT1400-0052CC?style=flat-square)
-![DJI Cloud API](https://img.shields.io/badge/DJI%20Cloud%20API-000000?style=flat-square)
-![MAVLink](https://img.shields.io/badge/MAVLink-FC6600?style=flat-square)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![RocketMQ](https://img.shields.io/badge/RocketMQ-D77310?style=for-the-badge&logo=apacherocketmq&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge)
+![Protobuf](https://img.shields.io/badge/Protobuf-512BD4?style=for-the-badge)
+
+**☁️ 中间件 & 运维**
+
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+![阿里云 OSS](https://img.shields.io/badge/%E9%98%BF%E9%87%8C%E4%BA%91_OSS-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white)
+![Nacos](https://img.shields.io/badge/Nacos-339AF0?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![ShedLock](https://img.shields.io/badge/ShedLock-4F46E5?style=for-the-badge)
+
+**🛠️ 工程化 & 可观测**
+
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Hutool](https://img.shields.io/badge/Hutool-6DB33F?style=for-the-badge)
+![Lombok](https://img.shields.io/badge/Lombok-BC4520?style=for-the-badge)
 
 ---
 
 ### 📦 重点项目
 
-| 项目 | 说明 | 技术栈 |
-| --- | --- | --- |
-| [**hexuezaixian**](https://github.com/qihua827/hexuezaixian) | 和学在线刷课工具（仅供参考） | Java |
-| **一网统飞服务端** | 低空“一网统飞”平台服务端：统一飞行服务、任务调度、地理围栏、飞行态势 | Spring Boot 4 · PostgreSQL · Redis · MQTT · MinIO · GeoServer |
-| **无人机综合管控平台** | 无人机综合管控系统（后端 + 前端）：三维态势大屏、实时视频、航线规划、多租户部署，已在多省市落地 | Spring Boot · Vue 3 · Cesium · ECharts · MQTT · WebSocket |
-| **DJI 机场云 API 对接** | 基于 DJI Cloud API 实现机场 / 无人机接入、视频直播、航线任务下发 | Java · DJI Cloud API |
-| **大疆航线 KMZ 工具** | 大疆航线 KMZ 文件生成与解析，支持航点飞行、建图航拍等模板 | Java · XStream |
-| **GB28181 视频接入** | 基于 WVP 的国标 GB28181 视频流媒体接入方案 | Java · GB28181 · ZLMediaKit |
-| **GAT1400 视图库** | 视图库国标协议：人脸 / 车牌上传、摘要认证、注册保活，已对接大华平台 | Java |
+#### 🛸 一网统飞服务端（政务低空飞行服务）
 
-> 💡 公司项目托管在私有仓库，暂未开源。
+> 面向**政务场景**的低空“一网统飞”飞行服务管理平台服务端，为政府低空经济与飞行服务提供统一底座。
+
+- ✈️ **飞行计划 / 任务全流程管理**：申报、审批、执行、归档
+- 📡 **实时通信**：无人机与机场设备统一接入、实时状态采集，基于 MQTT + WebSocket 实现飞行态势与指令双向通信
+- ⏱️ **分布式任务调度**：Redisson + ShedLock，保证多实例下的任务幂等与高可用
+- 🗺️ **飞行安全管控**：地理围栏、飞行区域管控
+- 🎬 **音视频处理与存储**：FFmpeg 音视频处理、MinIO 对象存储
+- 🔐 **安全与权限**：Spring Security + JWT，统一认证鉴权
+
+**技术栈**：Java · Spring Boot 4.x · PostgreSQL · Redis · Redisson · MQTT · MinIO · WebSocket · Spring Security · MapStruct · Prometheus
+
+#### 🛰️ 无人机综合管控平台
+
+> 面向**公安 / 政务**等行业的无人机综合管控平台（后端 + 前端），已在全国多个省市独立部署落地。
+
+- 🚁 **实时监控与指挥调度**：无人机实时状态监控、指挥调度、任务下发
+- 📹 **实时视频回传**：无人机视频流接入与播放
+- 🖥️ **态势展示**：飞行态势可视化大屏
+- 👥 **平台管理**：设备 / 组织 / 用户 / 权限管理
+- 🏢 **多租户架构**：支持多地区独立部署与定制化交付
+
+**技术栈**：Java · Spring Boot · MySQL · Redis · MQTT · WebSocket · MinIO · 阿里云 OSS · Spring Security · MyBatis-Plus · JWT
 
 ---
 
